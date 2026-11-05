@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Clean Sweep Updates</title><link>https://github.com/hurd300403/lightroom-removal-queue-releases/releases</link><description>Updates for installed Clean Sweep plug-ins.</description><item><title>Clean Sweep 0.7.4 Preview</title><sparkle:version>704</sparkle:version><sparkle:shortVersionString>0.7.4</sparkle:shortVersionString><sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion><sparkle:informationalUpdate></sparkle:informationalUpdate><link>https://github.com/hurd300403/lightroom-removal-queue-releases/releases/tag/v0.7.4</link><pubDate>Thu, 05 Nov 2026 00:54:34 +0000</pubDate><description># Clean Sweep 0.7.4 Preview
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Clean Sweep Updates</title><link>https://github.com/hurd300403/lightroom-removal-queue-releases/releases</link><description>Updates for installed Clean Sweep plug-ins.</description><item><title>Clean Sweep 0.7.5 Preview</title><sparkle:version>705</sparkle:version><sparkle:shortVersionString>0.7.5</sparkle:shortVersionString><sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion><sparkle:informationalUpdate></sparkle:informationalUpdate><link>https://github.com/hurd300403/lightroom-removal-queue-releases/releases/tag/v0.7.5</link><pubDate>Thu, 05 Nov 2026 01:16:04 +0000</pubDate><description># Clean Sweep 0.7.5 Preview
 
-- **Simpler matching menus.** File &gt; Plug-in Extras and Library &gt; Plug-in Extras now contain the same three commands: **Clean Sweep: Show Window**, **Clean Sweep: Check for Updates...**, and **Clean Sweep: Settings...**.
-- **One click to your controls.** Show Window opens the existing Clean Sweep status window with marking, processing, and changed-spot recovery controls. It is available while a batch is running and does not start or stop work.
-- **The same window shortcut.** Control–Option–Command–L opens Show Window from either menu. Previously installed, unchanged Show Queue shortcuts migrate automatically. Unchanged installer-owned shortcuts for retired menu commands are removed; custom assignments are preserved.
+- **Start Marking works again.** Fixes a startup error in 0.7.3–0.7.4 that could leave the window at Ready to start marking after clicking Start Marking, with no photos tracked.
+- **Your preferred tool follows you.** While marking is active, Clean Sweep selects your chosen Remove, Heal, or Clone tool on each photo you visit, including revisits. It applies once per visit and keeps Generative AI and Detect Objects off.
+- **Settings tools open correctly.** The same fix restores actions such as Save Diagnostic Report and avoids the related sign-out error.
+- **Failures are visible.** If an access check or action cannot finish, Clean Sweep reports the problem and releases its busy state so the controls do not silently stop responding.
 
-Finish or stop your batch, close the status window, and replace the complete plug-in folder. Reload the plug-in in Lightroom's Plug-in Manager, then restart Lightroom when convenient to refresh macOS menu shortcuts. Saved queues and account credentials remain in place. Patreon membership requirements and the guided recovery behavior introduced in 0.7.3 are unchanged.
+The three-command menus, Control–Option–Command–L window shortcut, and changed-spot recovery remain in place. Update by finishing or stopping your batch, closing the status window, replacing the complete plug-in folder, and reloading it in Plug-in Manager. Saved queues, photo edits, and account credentials remain in place.
 </description></item></channel></rss><!-- sparkle-signatures:
-edSignature: 7V4cl2JAkVF+DW4UQ8dyZ0eHelsgqGIUHp70UsiWmyR6OyA2JnUnMJzsyYMrqfqHdbfuocnVzbP/73zreQ0cBA==
-length: 2178
+edSignature: CxAZooNXmOQAfLcsI8JVMVcLqTqa+FsOfdCUKEcdTiqUfkTjWv9rE5Yn7bEGoR3Dc1QjiJteeFKDHdc8+Q5nAQ==
+length: 2142
 -->
